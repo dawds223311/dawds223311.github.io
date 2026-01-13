@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Kittipong Srimueang</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Sarabun', sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+        .resume { max-width: 800px; margin: 40px auto; background: #fff; box-shadow: 0 5px 30px rgba(0,0,0,0.1); }
+        .header { background: linear-gradient(135deg, #1e3a5f, #2c5282); color: #fff; padding: 40px; display: flex; gap: 30px; align-items: center; }
+        .avatar { width: 120px; height: 120px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 48px; color: #1e3a5f; font-weight: 700; }
+        .header-info h1 { font-size: 32px; font-weight: 700; margin-bottom: 5px; }
+        .header-info h2 { font-size: 18px; font-weight: 400; color: #90cdf4; margin-bottom: 15px; }
+        .contact-row { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; }
+        .contact-row span { display: flex; align-items: center; gap: 8px; }
+        .main { display: grid; grid-template-columns: 1fr 280px; }
+        .left { padding: 30px; }
+        .right { background: #f8fafc; padding: 30px; border-left: 1px solid #e2e8f0; }
+        .section { margin-bottom: 25px; }
+        .section-title { font-size: 16px; font-weight: 700; color: #1e3a5f; border-bottom: 2px solid #1e3a5f; padding-bottom: 8px; margin-bottom: 15px; text-transform: uppercase; }
+        .objective { font-size: 15px; color: #4a5568; }
+        .edu-item { margin-bottom: 15px; }
+        .edu-item h4 { font-weight: 600; color: #2d3748; }
+        .edu-item p { font-size: 14px; color: #718096; }
+        .skill-category { margin-bottom: 15px; }
+        .skill-category h4 { font-size: 14px; font-weight: 600; color: #2d3748; margin-bottom: 8px; }
+        .skill-bar { background: #e2e8f0; height: 8px; border-radius: 4px; margin-bottom: 6px; overflow: hidden; }
+        .skill-bar span { display: block; height: 100%; border-radius: 4px; }
+        .skill-bar.expert span { width: 90%; background: linear-gradient(90deg, #1e3a5f, #2c5282); }
+        .skill-bar.advanced span { width: 75%; background: linear-gradient(90deg, #2c5282, #4299e1); }
+        .skill-bar.intermediate span { width: 60%; background: linear-gradient(90deg, #4299e1, #63b3ed); }
+        .skill-name { font-size: 13px; color: #4a5568; display: flex; justify-content: space-between; margin-bottom: 3px; }
+        .strengths li { font-size: 14px; color: #4a5568; margin-bottom: 8px; padding-left: 15px; position: relative; }
+        .strengths li::before { content: "✓"; position: absolute; left: 0; color: #1e3a5f; font-weight: bold; }
+        .info-item { margin-bottom: 12px; }
+        .info-item label { font-size: 12px; color: #718096; display: block; }
+        .info-item span { font-size: 14px; color: #2d3748; font-weight: 500; }
+        @media print { body { background: #fff; } .resume { box-shadow: none; margin: 0; } }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="header">
+            <div class="avatar">KS</div>
+            <div class="header-info">
+                <h1>กิตติพงษ์ ศรีเมือง</h1>
+                <h2>Programmer Intern | JavaScript Developer</h2>
+                <div class="contact-row">
+                    <span>📱 090-013-6344</span>
+                    <span>✉️ kittipong020747@gmail.com</span>
+                    <span>📍 กรุงเทพฯ</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main">
+            <div class="left">
+                <div class="section">
+                    <div class="section-title">วัตถุประสงค์</div>
+                    <p class="objective">นักศึกษาสาขาไอที/คอมพิวเตอร์ที่กำลังมองหาตำแหน่งฝึกสหกิจในสายงาน Programmer เพื่อนำความรู้และทักษะด้าน JavaScript มาประยุกต์ใช้ในการทำงานจริง พร้อมเรียนรู้และพัฒนาตนเองอย่างต่อเนื่อง</p>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">การศึกษา</div>
+                    <div class="edu-item">
+                        <h4>ปริญญาตรี สาขาไอที / คอมพิวเตอร์</h4>
+                        <p>คาดว่าจะสำเร็จการศึกษา พ.ศ. 2568</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">ทักษะด้านการเขียนโปรแกรม</div>
+                    <div class="skill-category">
+                        <div class="skill-name"><span>JavaScript (ES6+)</span><span>เชี่ยวชาญ</span></div>
+                        <div class="skill-bar expert"><span></span></div>
+                        
+                        <div class="skill-name"><span>HTML5 / CSS3</span><span>ดีมาก</span></div>
+                        <div class="skill-bar advanced"><span></span></div>
+                        
+                        <div class="skill-name"><span>React / Node.js</span><span>ปานกลาง</span></div>
+                        <div class="skill-bar intermediate"><span></span></div>
+                        
+                        <div class="skill-name"><span>Python / Java</span><span>ปานกลาง</span></div>
+                        <div class="skill-bar intermediate"><span></span></div>
+                        
+                        <div class="skill-name"><span>SQL / Database</span><span>ปานกลาง</span></div>
+                        <div class="skill-bar intermediate"><span></span></div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">จุดแข็ง</div>
+                    <ul class="strengths">
+                        <li>มุ่งมั่นทำงานให้สำเร็จตามเป้าหมาย</li>
+                        <li>เก่งในการบริหารจัดการเวลา</li>
+                        <li>ชอบช่วยเหลือผู้อื่นและทำงานเป็นทีมได้ดี</li>
+                        <li>มีความอดทน สามารถทำงานที่ต้องใช้ความละเอียดได้</li>
+                        <li>พร้อมเรียนรู้สิ่งใหม่และพัฒนาตนเองอยู่เสมอ</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="right">
+                <div class="section">
+                    <div class="section-title">ข้อมูลส่วนตัว</div>
+                    <div class="info-item">
+                        <label>วันเกิด</label>
+                        <span>2 กรกฎาคม 2547 (21 ปี)</span>
+                    </div>
+                    <div class="info-item">
+                        <label>สัญชาติ</label>
+                        <span>ไทย</span>
+                    </div>
+                    <div class="info-item">
+                        <label>เริ่มงานได้</label>
+                        <span>พ.ศ. 2569</span>
+                    </div>
+                    <div class="info-item">
+                        <label>เงินเดือน</label>
+                        <span>ต่อรองได้</span>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">ตำแหน่งที่สนใจ</div>
+                    <div class="info-item">
+                        <span>• Programmer Intern</span>
+                    </div>
+                    <div class="info-item">
+                        <span>• JavaScript Developer</span>
+                    </div>
+                    <div class="info-item">
+                        <span>• Web Developer</span>
+                    </div>
+                    <div class="info-item">
+                        <span>• Frontend Developer</span>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">ความสนใจ</div>
+                    <div class="info-item">
+                        <span>🎮 E-Sports</span>
+                    </div>
+                    <div class="info-item">
+                        <span>♟️ หมากล้อม (โกะ)</span>
+                    </div>
+                    <div class="info-item">
+                        <span>🎵 R&B / Hip-Hop</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
